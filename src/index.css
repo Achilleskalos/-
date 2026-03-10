@@ -5,7 +5,19 @@
 }
 
 :root {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  --athens-deeper: #2e3546;   /* deepest bg — navbar, footer */
+  --athens-dark:   #2e3546;   /* page background */
+  --athens-mid:    #2b3d70;   /* card / panel background */
+  --athens-blue:   #2b3d70;   /* interactive element background */
+  --gold:          #c6934b;   /* h1 — amber/bronze accent */
+  --gold-light:    #b6b8bd;   /* h2 — silver/stone */
+  --heading-h3:    #e0ddd5;   /* h3 — parchment (lightest) */
+  --marble:        #e0ddd5;   /* body text */
+  --marble-muted:  #b6b8bd;   /* muted / secondary text */
+  --border:        #2b3d70;   /* borders */
+  --border-bright: #c6934b;   /* gold emphasis borders */
+
+  font-family: 'Georgia', 'Times New Roman', serif;
   line-height: 1.5;
   font-weight: 400;
   font-synthesis: none;
@@ -16,14 +28,9 @@
 body {
   min-width: 320px;
   min-height: 100vh;
-  background-color: #ffffff;
-  color: #213547;
+  background-color: var(--athens-dark);
+  color: var(--marble);
 }
 
-a {
-  text-decoration: none;
-}
-
-#root {
-  min-height: 100vh;
-}
+a { text-decoration: none; }
+#root { min-height: 100vh; }

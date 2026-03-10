@@ -1,14 +1,27 @@
 .footer {
-  background-color: #1a1a2e;
-  color: #aaa;
+  background-color: var(--athens-deeper);
+  color: var(--marble-muted);
   text-align: center;
   padding: 2rem;
   margin-top: auto;
+  border-top: 1px solid var(--border);
+  position: relative;
+}
+
+.footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 2rem;
+  right: 2rem;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border-bright), transparent);
 }
 
 .footer p {
   margin-bottom: 0.75rem;
-  font-size: 0.9rem;
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
 }
 
 .footer-links {
@@ -21,12 +34,11 @@
 }
 
 .footer-links a {
-  color: #aaa;
+  color: var(--marble-muted);
   text-decoration: none;
-  font-size: 0.9rem;
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
   transition: color 0.2s;
 }
 
-.footer-links a:hover {
-  color: #e94560;
-}
+.footer-links a:hover { color: var(--gold); }

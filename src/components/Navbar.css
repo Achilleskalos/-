@@ -3,18 +3,30 @@
   justify-content: space-between;
   align-items: center;
   padding: 1rem 2rem;
-  background-color: #1a1a2e;
+  background-color: var(--athens-deeper);
+  border-bottom: 1px solid var(--border);
   position: sticky;
   top: 0;
   z-index: 100;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 2px 16px rgba(0,0,0,0.7);
+}
+
+.navbar::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 2rem;
+  right: 2rem;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border-bright), transparent);
 }
 
 .navbar-logo a {
-  font-size: 1.4rem;
+  font-size: 1.3rem;
   font-weight: 700;
-  color: #e94560;
+  color: var(--gold);
   text-decoration: none;
+  letter-spacing: 0.1em;
 }
 
 .navbar-links {
@@ -29,12 +41,13 @@
 }
 
 .navbar-links a {
-  color: #ccc;
+  color: var(--marble-muted);
   text-decoration: none;
-  font-size: 1rem;
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
   transition: color 0.2s;
 }
 
 .navbar-links a:hover {
-  color: #e94560;
+  color: var(--gold);
 }
