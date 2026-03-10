@@ -1,0 +1,135 @@
+.info-content {
+  flex: 1;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+  width: 100%;
+}
+
+.info-hero {
+  text-align: center;
+  padding: 3rem 0 2rem;
+  border-bottom: 2px solid #f0f0f0;
+  margin-bottom: 2rem;
+}
+
+.info-hero h1 {
+  font-size: 2.5rem;
+  color: #1a1a2e;
+  margin-bottom: 0.75rem;
+}
+
+.info-hero p {
+  font-size: 1.1rem;
+  color: #666;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* Module quick-nav */
+.module-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 2.5rem;
+  padding: 1.25rem;
+  background: #f9f9f9;
+  border-radius: 12px;
+  border: 1px solid #eee;
+}
+
+.module-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.9rem;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  text-decoration: none;
+  color: #1a1a2e;
+  font-size: 0.9rem;
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.module-nav-item:hover {
+  background: #e94560;
+  border-color: #e94560;
+  color: white;
+}
+
+/* Sections */
+.info-section {
+  margin-bottom: 3.5rem;
+  scroll-margin-top: 80px;
+}
+
+.info-section h2 {
+  font-size: 1.5rem;
+  color: #1a1a2e;
+  margin-bottom: 0.5rem;
+  padding-left: 0.75rem;
+  border-left: 4px solid #e94560;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.info-icon {
+  font-size: 1.4rem;
+}
+
+.section-desc {
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 1.25rem;
+  padding-left: 0.75rem;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
+
+.info-card {
+  background: #f9f9f9;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.info-card:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  transform: translateY(-3px);
+}
+
+.info-card h3 {
+  font-size: 1rem;
+  color: #e94560;
+  margin-bottom: 0.5rem;
+}
+
+.info-card p {
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.7;
+  flex: 1;
+}
+
+.card-link {
+  display: block;
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  color: #e94560;
+  font-weight: 600;
+}
+
+a.info-card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+}
